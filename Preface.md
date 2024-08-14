@@ -36,6 +36,14 @@ personal use. I make no guarantee on its effectiveness, reliability, stability
 or fitness for use. Consult the [MIT license][mit-license] should you have any 
 doubt or query.
 
+[[assets/images/chcl3-services.png|alt=Services]]
+[[assets/images/chcl3-ipaddrs.png|alt=IP Addresses]]
+[[assets/images/chcl3-dns.png|alt=DNS Names]]
+[[assets/images/chcl3-schtasks.png|alt=Scheduled Tasks]]
+[[assets/images/chcl3-regkeys.png|alt=Registry Keys]]
+[[assets/images/chcl3-files.png|alt=Data Files]]
+
+
 [ms-telemetry]: https://www.linkedin.com/pulse/microsoft-pushes-win10-telemetry-win78-brian-clark
 [ooshutup10]: https://www.oo-software.com/en/shutup10
 [spybot]: https://www.safer-networking.org/products/spybot-anti-beacon/

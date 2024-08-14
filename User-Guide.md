@@ -13,6 +13,8 @@ system changes.
 Using _CHCl<sub>3</sub>_ as a CMD/Batch script is the easiest as it has no
 pre-requisite software component.
 
+[[assets/images/chcl3-cmd.png|alt=Running CMD/Batch Script]]
+
 Method 1: Use Command Prompt
 
 1. Run a Command Prompt as an Administrator.
@@ -31,6 +33,8 @@ Method 2: Run from Explorer
 _CHCl<sub>3</sub>_ is available as a VBScript. This requires the Microsoft 
 _Windows Script Host (WSH)_, which comes pre-installed in Windows 7.
 
+[[assets/images/chcl3-vbs.png|alt=Running VBScript]]
+
 Method 1: Use WScript.exe
 
 1. Run a Command Prompt as an Administrator.
@@ -47,9 +51,13 @@ Method 1: Use CScript.exe
 
 ## Powershell Script
 
-Lastly, _CHCl<sub>3</sub>_ is available as a Powershell script. This requires 
-Windows Powershell 5.0 at the minimum. Windows 7 comes with Powershell 2.0 by
-default, so we need to install the following software updates: 
+Lastly, _CHCl<sub>3</sub>_ is available as a Powershell script. 
+
+[[assets/images/chcl3-ps1.png|alt=Running Powershell Script]]
+
+This requires Windows Powershell 5.0 at the minimum. Windows 7 comes with 
+Powershell 2.0 by default, so we need to install the following software 
+updates: 
 
 - [Windows 7 Service Pack 1][w7sp1]
 - [.NET Framework 4.5 or later][netfx]
@@ -64,6 +72,8 @@ Then run Powershell as administrator:
 5. Type `Set-Execution-Policy -Execution-Policy Unrestricted` and press **Enter**
 6. Type `Y` or `A` to allow running of Powershell scripts
 7. Type `.\chcl3.ps1` and press **Enter**
+
+
 
 [w7sp1]: https://www.catalog.update.microsoft.com/Search.aspx?q=KB976932
 [netfx]: https://www.microsoft.com/en-us/download/details.aspx?id=42642
