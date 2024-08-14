@@ -47,7 +47,7 @@ Method 1: Use CScript.exe
 
 ## Powershell Script
 
-Lastly, _CHCl<sub>3</sub>_ is available as a VBScript. This requires the
+Lastly, _CHCl<sub>3</sub>_ is available as a Powershell script. This requires 
 Windows Powershell 5.0 at the minimum. Windows 7 comes with Powershell 2.0 by
 default, so we need to install the following software updates: 
 

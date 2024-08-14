@@ -7,28 +7,28 @@ account. Subsequent versions of Windows roll out increasingly comprehensive and
 detailed user and device profiling.
 
 Privacy-conscious users who were still on Windows 7 made a decision not 
-to adopt the newer Windows 8 and 10, or try to delay the switchover. Seeing 
-that users were procrastinating and against adopting Windows 8 and 10,  
-[Microsoft decided to push the telemetry collection to Windows 7 users in 2015.][ms-telemetry]
-This came in a form of as Windows updates. Any Windows 7 users with Windows 
-automatic updates turned on would receive and install telemetry-related 
+to adopt the newer Windows 8 and 10; they tried to delay the switchover. Seeing 
+that users were procrastinating and against adopting Windows 8 and 10,
+[Microsoft decided to push telemetry collection to Windows 7 users in 2015.][ms-telemetry]
+This came as a series of Windows updates. Any Windows 7 users with Windows 
+automatic updates turned on would have received and installed telemetry-related 
 functionalities without their knowledge or intervention.
 
 This prompted various efforts by users to develop similar scripts to automate
-the removals of such Windows updates, which resulted in an cat-and-mouse arm 
+the removals of such Windows updates. This resulted in a cat-and-mouse arm 
 race that made Microsoft release yet more updates to reinstall removed telemetry 
-collection functions. This finally stopped when Microsoft officially ended 
+collection functions. It finally stopped when Microsoft officially ended 
 support for Windows 7 on January 14, 2020.
 
-_CHCl<sub>3</sub>_ is one of the many scripts that were developed to thwart
-Windows telemetry data collection. It is never intended for public distribution 
-or use.
+_CHCl<sub>3</sub>_ is one of the many user scripts that were developed to thwart
+Windows telemetry data collection. It was never intended for public 
+distribution or use.
 
 ## Disclaimer
 
 Honestly speaking, there are other well-tested popular alternatives which I 
 highly recommend you to use if you are looking to debloat your Windows device.
-Examples are [O&O ShutUp10++][ooshutup10], [Spybot Anti-Beacon][], 
+Examples are [O&O ShutUp10++][ooshutup10], [Spybot Anti-Beacon][spybot], 
 [Tron script][tron] and [Windows10Debloater][win10debloater].
 
 _CHCl<sub>3</sub>_ is simply a personal tool which is chiefly developed for my 
